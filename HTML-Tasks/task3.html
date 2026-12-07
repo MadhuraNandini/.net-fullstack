@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <center>
+        <h1>STUDENT REGISTRATION FORM</h1>
+        <p>Enter your details to register</p>
+    </center>
+
+    <hr>
+
+    <form action="#" method="post">
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Enter your full name" required>
+            <br><br>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username"
+                   placeholder="Enter username" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter phone number"
+                   pattern="[0-9]{10}" required>
+            <br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <label>Gender:</label>
+
+            <input type="radio" id="male" name="gender"
+                   value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender"
+                   value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender"
+                   value="Other">
+            <label for="other">Other</label>
+            <br><br>
+
+            <label for="address">Address:</label>
+            <br>
+            <textarea id="address" name="address"
+                      rows="4" cols="40"
+                      placeholder="Enter your address"
+                      required></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Account Information -->
+        <fieldset>
+            <legend><b>Account Information</b></legend>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password"
+                   name="password"
+                   placeholder="Enter password" required>
+            <br><br>
+
+            <label for="confirm">Confirm Password:</label>
+            <input type="password" id="confirm"
+                   name="confirm"
+                   placeholder="Confirm password" required>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Educational Information -->
+        <fieldset>
+            <legend><b>Educational Information</b></legend>
+
+            <label for="qualification">Qualification:</label>
+
+            <select id="qualification" name="qualification" required
