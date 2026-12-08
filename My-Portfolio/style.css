@@ -1,0 +1,275 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081b29;
+    color: white;
+}
+
+/* Navigation Bar */
+header {
+    background: #05131d;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #00eeff;
+    font-size: 25px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #00eeff;
+}
+
+/* Home Section */
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+}
+
+.home-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #00eeff;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.home h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home h1 span,
+.heading span {
+    color: #00eeff;
+}
+
+.home h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    line-height: 1.8;
+    color: #d0dce3;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00eeff;
+    color: #081b29;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.second-btn {
+    background: transparent;
+    border: 2px solid #00eeff;
+    color: #00eeff;
+}
+
+/* Common Section */
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+/* About Section */
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    background: #102c40;
+    padding: 30px;
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+.about-content h3 {
+    color: #00eeff;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #d0dce3;
+}
+
+/* Cards */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: #102c40;
+    padding: 30px;
+    border-radius: 15px;
+    width: 280px;
+    border: 1px solid #00eeff;
+    transition: 0.3s;
+    line-height: 1.7;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 15px #00eeff;
+}
+
+.card h3 {
+    color: #00eeff;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: #102c40;
+    padding: 18px 35px;
+    border: 1px solid #00eeff;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #00eeff;
+    color: #081b29;
+    transform: scale(1.08);
+}
+
+/* Projects */
+.project-card {
+    text-align: left;
+    width: 310px;
+}
+
+.project-card p {
+    margin-bottom: 12px;
+}
+
+/* Internship */
+#internship .card {
+    max-width: 650px;
+    width: 100%;
+    margin: auto;
+}
+
+/* Contact */
+.contact-box {
+    background: #102c40;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+    line-height: 2.2;
+}
+
+.contact-box a {
+    color: #00eeff;
+    text-decoration: none;
+}
+
+.contact-box a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background: #05131d;
+    padding: 20px;
+    text-align: center;
+    color: #d0dce3;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home {
+        min-height: 75vh;
+        padding: 50px 7%;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .home h2 {
+        font-size: 19px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .heading {
+        font-size: 28px;
+    }
+}
