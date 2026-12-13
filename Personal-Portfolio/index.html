@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Madhura Nandini Nada | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+
+        <h2 class="logo">Madhura Nandini<span>.</span></h2>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <section class="profile" id="home">
+
+        <div class="profile-image">
+            <img src="./PHOTO.jpeg" alt="Madhura Nandini Profile">
+        </div>
+
+        <div class="profile-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm
+                <span>Madhura Nandini Nada</span>
+            </h1>
+
+            <h3>Engineering Student | Web Developer</h3>
+
+            <p>
+                I am a motivated and enthusiastic engineering student
+                interested in web development and software technologies.
+                I enjoy learning new skills and developing creative
+                projects that solve real-world problems.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+    </section>
+
+    <section class="skills section" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <p class="section-description">
+            Technologies I work with
+        </p>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">React.js</div>
+            <div class="skill-card">Node.js</div>
+            <div class="skill-card">MongoDB</div>
+            <div class="skill-card">SQL</div>
+
+        </div>
+
+    </section>
+
+
+    <section class="projects section" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="section-description">
+            Some projects I have developed
+        </p>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <span class="project-number">01</span>
+
+                <h3>Auto Timetable Generation</h3>
+
+                <p>
+                    A MERN stack application that automatically
+                    generates college timetables based on
+                    subjects, faculty and available periods.
+                </p>
+
+                <button class="project-link"
+                    onclick="showProject('timetable')">
+                    View Project →
+                </button>
+
+            </div>
+
+            <div class="project-card">
+
+                <span class="project-number">02</span>
+
+                <h3>Smart Lender</h3>
+
+                <p>
+                    A machine learning project that predicts
+                    loan approval using algorithms such as
+                    Random Forest and XGBoost.
+                </p>
+
+                <button class="project-link"
+                    onclick="showProject('lender')">
+                    View Project →
+                </button>
+
+            </div>
+
+            <div class="project-card">
+
+                <span class="project-number">03</span>
+
+                <h3>Digital Krishi Mitra</h3>
+
+                <p>
+                    A smart agriculture application that provides
+                    farmers with government schemes, crop
+                    information and market price details.
+                </p>
+
+                <button class="project-link"
+                    onclick="showProject('krishi')">
+                    View Project →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="project-modal" id="projectModal">
+
+        <div class="modal-content">
+
+            <button class="close-btn"
+                onclick="closeProject()"
+                aria-label="Close popup">
+                &times;
+            </button>
+
+            <h2 id="projectTitle"></h2>
+
+            <p id="projectDescription"></p>
+
+            <h3>Technologies Used</h3>
+
+            <p id="projectTech"></p>
+
+            <h3>Key Features</h3>
+
+            <ul id="projectFeatures"></ul>
+
+        </div>
+
+    </div>
+
+    <section class="achievements section" id="achievements">
+
+        <h2 class="section-title">Achievements</h2>
+
+        <p class="section-description">
+            My learning and development journey
+        </p>
+
+        <div class="achievement-container">
+
+            <div class="achievement-card">
+
+                <h3>01</h3>
+
+                <p>
+                    Completed academic projects in web development.
+                </p>
+
+            </div>
+
+            <div class="achievement-card">
+
+                <h3>02</h3>
+
+                <p>
+                    Participated in technical training and
+                    internship activities.
+                </p>
+
+            </div>
+
+            <div class="achievement-card">
+
+                <h3>03</h3>
+
+                <p>
+                    Developed practical knowledge in programming
+                    and technology.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="contact section" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="section-description">
+        </p>
+
+        <div class="contact-container">
+
+            <div class="contact-item">
+
+                <h3>Email</h3>
+
+                <a href="mailto:madhuranandininada@gmail.com">
+                    madhuranandininada@gmail.com
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>Phone</h3>
+
+                <a href="tel:+917013455369">
+                    +91 7013455369
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>LinkedIn</h3>
+
+                <a href="https://www.linkedin.com/in/madhura-nandini-nada-1b7030356"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My LinkedIn →
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>GitHub</h3>
+
+                <a href="https://github.com/MadhuraNandini"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My GitHub →
+                </a>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Madhura Nandini Nada. All Rights Reserved.
+        </p>
+
+    </section>
+
+    <a href="#home" class="back-to-top">↑</a>
+
+
+    <script>
+
+        const projects = {
+
+            timetable: {
+
+                title: "Auto Timetable Generation",
+
+                description:
+                    "Auto Timetable Generation is a web application developed using the MERN stack. It automatically generates college timetables based on subjects, faculty availability and classroom schedules.",
+
+                tech:
+                    "MongoDB, Express.js, React.js, Node.js",
+
+                features: [
+                    "Automatic timetable generation",
+                    "Faculty and subject management",
+                    "Classroom and period allocation",
+                    "Reduces manual timetable preparation"
+                ]
+
+            },
+
+
+            lender: {
+
+                title: "Smart Lender - Loan Approval Prediction",
+
+                description:
+                    "Smart Lender is a machine learning project that predicts whether a loan application is eligible for approval by analyzing applicant information.",
+
+                tech:
+                    "Python, Machine Learning, Random Forest, XGBoost",
+
+                features: [
+                    "Loan approval prediction",
+                    "Data preprocessing",
+                    "Random Forest algorithm",
+                    "XGBoost algorithm"
+                ]
+
+            },
+
+
+            krishi: {
+
+                title: "Digital Krishi Mitra",
+
+                description:
+                    "Digital Krishi Mitra is a smart farming guidance application designed to provide useful agricultural information to farmers.",
+
+                tech:
+                    "HTML, CSS, JavaScript, Web Technologies",
+
+                features: [
+                    "Government agricultural schemes",
+                    "Crop-wise information",
+                    "Daily market price updates",
+                    "English and Telugu language support",
+                    "Farmer guidance through chatbot"
+                ]
+
+            }
+
+        };
+
+        function showProject(projectName) {
+
+            const project = projects[projectName];
+
+            if (!project) return;
+
+            document.getElementById("projectTitle").innerText =
+                project.title;
+
+            document.getElementById("projectDescription").innerText =
+                project.description;
+
+            document.getElementById("projectTech").innerText =
+                project.tech;
+
+            const featureList =
+                document.getElementById("projectFeatures");
+
+            featureList.innerHTML = "";
+
+            project.features.forEach(function(feature) {
+
+                const li = document.createElement("li");
+
+                li.innerText = feature;
+
+                featureList.appendChild(li);
+
+            });
+
+            document.getElementById("projectModal").style.display =
+                "flex";
+
+        }
+
+
+        function closeProject() {
+
+            document.getElementById("projectModal").style.display =
+                "none";
+
+        }
+
+        document.getElementById("projectModal").addEventListener(
+            "click",
+            function(event) {
+
+                if (event.target === this) {
+                    closeProject();
+                }
+
+            }
+        );
+
+
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+                closeProject();
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
