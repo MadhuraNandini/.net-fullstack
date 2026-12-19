@@ -1,0 +1,38 @@
+
+body {
+  background-color: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.movie-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-poster {
+  height: 280px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+pre {
+  background: #212529;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+@media (max-width: 576px) {
+  .movie-poster {
+    height: 220px;
+  }
+}

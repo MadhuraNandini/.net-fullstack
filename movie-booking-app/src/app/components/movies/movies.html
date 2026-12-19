@@ -1,0 +1,119 @@
+
+<div class="container mt-4">
+
+  <h2 class="text-center mb-4">
+    🎬 Available Movies
+  </h2>
+
+  <!-- Language Filter -->
+
+  <div class="row mb-4">
+
+    <div class="col-md-4">
+
+      <label class="form-label">
+        Select Language
+      </label>
+
+      <select class="form-select"
+              [(ngModel)]="selectedLanguage">
+
+        <option value="All">All Languages</option>
+
+        <option *ngFor="let language of ['Telugu', 'Hindi', 'Tamil']"
+                [value]="language">
+
+          {{ language }}
+
+        </option>
+
+      </select>
+
+    </div>
+
+    <!-- Status Filter -->
+
+    <div class="col-md-4">
+
+      <label class="form-label">
+        Select Status
+      </label>
+
+      <select class="form-select"
+              [(ngModel)]="selectedStatus">
+
+        <option value="All">All Status</option>
+        <option value="Now Showing">Now Showing</option>
+        <option value="Coming Soon">Coming Soon</option>
+        <option value="Housefull">Housefull</option>
+
+      </select>
+
+    </div>
+
+    <!-- Show Timing -->
+
+    <div class="col-md-4">
+
+      <label class="form-label">
+        Select Show Timing
+      </label>
+
+      <select class="form-select"
+              [(ngModel)]="selectedTiming">
+
+        <option *ngFor="let time of showTimings"
+                [value]="time">
+
+          {{ time }}
+
+        </option>
+
+      </select>
+
+    </div>
+
+  </div>
+
+  <div class="alert alert-info">
+    Selected Show Time: {{ selectedTiming }}
+  </div>
+
+  <!-- Movie Cards -->
+
+  <div class="row g-4"
+       *ngIf="filteredMovies.length > 0; else noMovies">
+
+    <div class="col-lg-3 col-md-4 col-sm-6"
+         *ngFor="let movie of filteredMovies">
+
+      <app-movie-card
+        [movie]="movie"
+        (book)="bookTicket($event)">
+      </app-movie-card>
+
+    </div>
+
+  </div>
+
+  <!-- No Movies -->
+
+  <ng-template #noMovies>
+
+    <div class="alert alert-warning text-center">
+      No Movies Found
+    </div>
+
+  </ng-template>
+
+  <!-- JSON Pipe Debugging -->
+
+  <div class="mt-5">
+
+    <h4>Selected Movie Information (JSON)</h4>
+
+    <pre>{{ selectedMovie | json }}</pre>
+
+  </div>
+
+</div>
