@@ -1,0 +1,26 @@
+header {
+  background-color: #263b80;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+  font-size: 17px;
+}
+
+nav a:hover {
+  color: yellow;
+}
