@@ -1,0 +1,191 @@
+
+<div class="container py-5">
+
+  <h2 class="text-center fw-bold mb-4">
+    Explore TV Shows
+  </h2>
+
+  <p class="text-center text-muted mb-4">
+    Explore English and Telugu TV Shows
+  </p>
+
+  <!-- Search -->
+  <div class="input-group mb-4">
+
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Search TV shows..."
+      [(ngModel)]="searchText"
+      (keyup.enter)="searchShows()">
+
+    <button
+      class="btn btn-primary"
+      (click)="searchShows()">
+      Search
+    </button>
+
+  </div>
+
+  <!-- Filters -->
+  <div class="row g-3 mb-4">
+
+    <!-- Language -->
+    <div class="col-md-3">
+
+      <label class="form-label fw-bold">
+        Language
+      </label>
+
+      <select
+        class="form-select"
+        [(ngModel)]="selectedLanguage">
+
+        <option value="">All Languages</option>
+        <option value="English">English</option>
+        <option value="Telugu">Telugu</option>
+
+      </select>
+
+    </div>
+
+    <!-- Genre -->
+    <div class="col-md-3">
+
+      <label class="form-label fw-bold">
+        Genre
+      </label>
+
+      <select
+        class="form-select"
+        [(ngModel)]="selectedGenre">
+
+        <option value="">All Genres</option>
+
+        @for (genre of genres; track genre) {
+          <option [value]="genre">
+            {{ genre }}
+          </option>
+        }
+
+      </select>
+
+    </div>
+
+    <!-- Rating -->
+    <div class="col-md-2">
+
+      <label class="form-label fw-bold">
+        Rating
+      </label>
+
+      <select
+        class="form-select"
+        [(ngModel)]="selectedRating">
+
+        <option value="">All Ratings</option>
+        <option value="high">8 and above</option>
+        <option value="medium">6 to below 8</option>
+        <option value="low">Below 6</option>
+        <option value="unrated">Not Rated</option>
+
+      </select>
+
+    </div>
+
+    <!-- Status -->
+    <div class="col-md-2">
+
+      <label class="form-label fw-bold">
+        Status
+      </label>
+
+      <select
+        class="form-select"
+        [(ngModel)]="selectedStatus">
+
+        <option value="">All Status</option>
+        <option value="Running">Running</option>
+        <option value="Ended">Ended</option>
+        <option value="To Be Determined">To Be Determined</option>
+        <option value="In Development">In Development</option>
+
+      </select>
+
+    </div>
+
+    <!-- Clear Filters -->
+    <div class="col-md-2 d-flex align-items-end">
+
+      <button
+        class="btn btn-secondary w-100"
+        (click)="clearFilters()">
+
+        Clear Filters
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Show Count -->
+  @if (!loading && !errorMessage) {
+    <p class="text-muted mb-3">
+      Total Shows: {{ filteredShows.length }}
+    </p>
+  }
+
+  <!-- Loading -->
+  @if (loading) {
+
+    <div class="text-center py-5">
+
+      <div class="spinner-border text-primary"></div>
+
+      <p class="mt-2">Loading TV shows...</p>
+
+    </div>
+
+  }
+
+  <!-- Error -->
+  @if (errorMessage) {
+
+    <div class="alert alert-danger">
+      {{ errorMessage }}
+    </div>
+
+  }
+
+  <!-- Show Cards -->
+  @if (!loading && !errorMessage) {
+
+    @if (filteredShows.length > 0) {
+
+      <div class="row g-4">
+
+        @for (show of filteredShows; track show.id) {
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+
+            <app-show-card [show]="show">
+            </app-show-card>
+
+          </div>
+
+        }
+
+      </div>
+
+    } @else {
+
+      <div class="alert alert-warning text-center">
+        No Shows Found
+      </div>
+
+    }
+
+  }
+
+</div>

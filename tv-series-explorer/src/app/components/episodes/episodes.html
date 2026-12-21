@@ -1,0 +1,161 @@
+
+<div class="container py-5">
+
+  <h2 class="text-center fw-bold mb-4">
+    TV Show Episodes
+  </h2>
+
+  <!-- Season Filter -->
+
+  <div class="row mb-4">
+
+    <div class="col-md-4 mx-auto">
+
+      <label class="form-label fw-bold">
+        Filter by Season
+      </label>
+
+      <select
+        class="form-select"
+        [(ngModel)]="selectedSeason">
+
+        <option value="">All Seasons</option>
+
+        @for (season of seasons; track season) {
+
+          <option [value]="season">
+            Season {{ season }}
+          </option>
+
+        }
+
+      </select>
+
+    </div>
+
+  </div>
+
+  <!-- Loading -->
+
+  @if (loading) {
+
+    <div class="text-center py-5">
+
+      <div class="spinner-border text-primary"></div>
+
+      <p class="mt-2">
+        Loading episodes...
+      </p>
+
+    </div>
+
+  }
+
+  <!-- Error -->
+
+  @if (errorMessage) {
+
+    <div class="alert alert-danger">
+      {{ errorMessage }}
+    </div>
+
+  }
+
+  <!-- Episodes -->
+
+  @if (!loading && !errorMessage) {
+
+    @if (filteredEpisodes.length > 0) {
+
+      <div class="row g-4">
+
+        @for (episode of filteredEpisodes; track episode.id) {
+
+          <div class="col-md-4 col-sm-6">
+
+            <div class="card h-100 shadow-sm">
+
+              @if (episode.image?.medium) {
+
+                <img
+                  [src]="episode.image.medium"
+                  [alt]="episode.name"
+                  class="card-img-top episode-image">
+
+              } @else {
+
+                <div class="no-image">
+                  No Episode Image
+                </div>
+
+              }
+
+              <div class="card-body">
+
+                <h5 class="card-title fw-bold">
+                  {{ episode.name }}
+                </h5>
+
+                <p>
+                  <strong>Season:</strong>
+                  {{ episode.season }}
+                </p>
+
+                <p>
+                  <strong>Episode:</strong>
+                  {{ episode.number ?? 'Not Available' }}
+                </p>
+
+                <p>
+                  <strong>Runtime:</strong>
+                  {{ episode.runtime | runtimeFormat }}
+                </p>
+
+                <p>
+                  <strong>Air Date:</strong>
+
+                  @if (episode.airdate) {
+                    {{ episode.airdate | date:'dd MMM yyyy' }}
+                  } @else {
+                    Not Available
+                  }
+
+                </p>
+
+                <p>
+                  {{ episode.summary | shortDescription:150 }}
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        }
+
+      </div>
+
+    } @else {
+
+      <div class="alert alert-warning text-center">
+        No Episodes Found
+      </div>
+
+    }
+
+  }
+
+  <div class="text-center mt-4">
+
+    <a
+      [routerLink]="['/shows', showId]"
+      class="btn btn-primary">
+
+      Back to Show Details
+
+    </a>
+
+  </div>
+
+</div>
