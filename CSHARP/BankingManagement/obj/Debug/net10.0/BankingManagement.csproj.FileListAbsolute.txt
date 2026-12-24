@@ -1,0 +1,15 @@
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\bin\Debug\net10.0\BankingManagement.exe
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\bin\Debug\net10.0\BankingManagement.deps.json
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\bin\Debug\net10.0\BankingManagement.runtimeconfig.json
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\bin\Debug\net10.0\BankingManagement.dll
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\bin\Debug\net10.0\BankingManagement.pdb
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\BankingManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\BankingManagement.AssemblyInfoInputs.cache
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\BankingManagement.AssemblyInfo.cs
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\BankingManagement.csproj.CoreCompileInputs.cache
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\BankingManagement.sourcelink.json
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\BankingManagement.dll
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\refint\BankingManagement.dll
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\BankingManagement.pdb
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\BankingManagement.genruntimeconfig.cache
+D:\HCL\.net-fullstack\CSHARP\BankingManagement\obj\Debug\net10.0\ref\BankingManagement.dll
