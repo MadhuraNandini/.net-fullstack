@@ -1,0 +1,51 @@
+body {
+  background-color: #f5f7fa;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  border-radius: 10px 10px 0 0 !important;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.form-control,
+.form-select {
+  padding: 10px;
+}
+
+.btn {
+  border-radius: 6px;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 12px;
+}
+
+.nav-link:hover {
+  color: #dce8ff !important;
+}
+
+.invalid-feedback {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .nav-link {
+    margin-left: 5px;
+  }
+}
